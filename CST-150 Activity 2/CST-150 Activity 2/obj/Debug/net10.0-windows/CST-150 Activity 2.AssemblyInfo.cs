@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CST-150 Activity 2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ffb88bc4b41bc4588e3f6ae816438bd8db3fb6c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c3d8e24a966234dd0a9b2966046286acf3db83b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CST-150 Activity 2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CST-150 Activity 2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
