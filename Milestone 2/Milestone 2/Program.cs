@@ -1,3 +1,10 @@
+/*
+ * Somi Seol
+ * CST-150
+ * Milestone 2
+ * 20261213
+ */
+
 namespace Milestone_2
 {
     internal static class Program

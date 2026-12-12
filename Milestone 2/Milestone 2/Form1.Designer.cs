@@ -1,4 +1,11 @@
-﻿namespace Milestone_2
+﻿/*
+ * Somi Seol
+ * CST-150
+ * Milestone 2
+ * 20261213
+ */
+
+namespace Milestone_2
 {
     partial class Form1
     {
@@ -28,12 +35,45 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            BtnDisplayInventory = new Button();
+            lblInventory = new Label();
+            SuspendLayout();
+            // 
+            // BtnDisplayInventory
+            // 
+            BtnDisplayInventory.Location = new Point(12, 12);
+            BtnDisplayInventory.Name = "BtnDisplayInventory";
+            BtnDisplayInventory.Size = new Size(108, 23);
+            BtnDisplayInventory.TabIndex = 3;
+            BtnDisplayInventory.Text = "display inventory";
+            BtnDisplayInventory.UseVisualStyleBackColor = true;
+            BtnDisplayInventory.Click += BtnDisplayInventory_Click;  // handler
+            // 
+            // lblInventory
+            // 
+            lblInventory.AutoSize = true;
+            lblInventory.Location = new Point(12, 38);
+            lblInventory.Name = "lblInventory";
+            lblInventory.Size = new Size(57, 15);
+            lblInventory.TabIndex = 4;
+            lblInventory.Text = "inventory";
+            lblInventory.Visible = false;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(493, 250);
+            Controls.Add(lblInventory);
+            Controls.Add(BtnDisplayInventory);
+            Name = "Form1";
             Text = "Form1";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+        private Button BtnDisplayInventory;
+        private Label lblInventory;
     }
 }

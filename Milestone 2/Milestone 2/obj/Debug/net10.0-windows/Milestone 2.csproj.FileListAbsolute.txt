@@ -1,0 +1,19 @@
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\bin\Debug\net10.0-windows\Milestone 2.exe
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\bin\Debug\net10.0-windows\Milestone 2.deps.json
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\bin\Debug\net10.0-windows\Milestone 2.runtimeconfig.json
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\bin\Debug\net10.0-windows\Milestone 2.runtimeconfig.dev.json
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\bin\Debug\net10.0-windows\Milestone 2.dll
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\bin\Debug\net10.0-windows\Milestone 2.pdb
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone_2.Form1.resources
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.csproj.GenerateResource.cache
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.AssemblyInfoInputs.cache
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.AssemblyInfo.cs
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.csproj.CoreCompileInputs.cache
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.sourcelink.json
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.dll
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\refint\Milestone 2.dll
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.pdb
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Milestone 2.genruntimeconfig.cache
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\ref\Milestone 2.dll
+C:\Users\somis\source\repos\CST-150\Milestone 2\Milestone 2\obj\Debug\net10.0-windows\Mileston.11D1FACA.Up2Date
