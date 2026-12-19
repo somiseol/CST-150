@@ -1,0 +1,19 @@
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\bin\Debug\net10.0-windows\CST-150 Activity 3.exe
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\bin\Debug\net10.0-windows\CST-150 Activity 3.deps.json
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\bin\Debug\net10.0-windows\CST-150 Activity 3.runtimeconfig.json
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\bin\Debug\net10.0-windows\CST-150 Activity 3.runtimeconfig.dev.json
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\bin\Debug\net10.0-windows\CST-150 Activity 3.dll
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\bin\Debug\net10.0-windows\CST-150 Activity 3.pdb
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST_150_Activity_3.FrmMain.resources
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.csproj.GenerateResource.cache
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.AssemblyInfoInputs.cache
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.AssemblyInfo.cs
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.csproj.CoreCompileInputs.cache
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.sourcelink.json
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.dll
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\refint\CST-150 Activity 3.dll
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.pdb
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 Activity 3.genruntimeconfig.cache
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\ref\CST-150 Activity 3.dll
+C:\Users\somis\source\repos\CST-150\CST-150 Activity 3\CST-150 Activity 3\obj\Debug\net10.0-windows\CST-150 .F5CDDB51.Up2Date

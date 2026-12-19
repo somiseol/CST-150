@@ -27,8 +27,6 @@ namespace Milestone_2
             base.Dispose(disposing);
         }
 
-        #region Windows Form Designer generated code
-
         /// <summary>
         ///  Required method for Designer support - do not modify
         ///  the contents of this method with the code editor.
@@ -72,7 +70,6 @@ namespace Milestone_2
             PerformLayout();
         }
 
-        #endregion
         private Button BtnDisplayInventory;
         private Label lblInventory;
     }

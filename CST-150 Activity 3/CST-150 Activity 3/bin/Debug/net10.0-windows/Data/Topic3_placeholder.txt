@@ -1,0 +1,5 @@
+shirt,blue,24
+shirt,white,40
+pants,black,18
+pants,khaki,12
+jacket,green,7
