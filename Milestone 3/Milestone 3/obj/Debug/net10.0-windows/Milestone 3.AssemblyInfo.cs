@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Milestone 3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55f66452bc80cec70ff4a5a987113b5c69ab296f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f34f8232f83acdb41cc3eeb701ea814f15dc23bb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Milestone 3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Milestone 3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

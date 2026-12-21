@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{33C51411-527E-4646-8E7E-DF97AC62EFF7}|CST-150 Activity 3\\CST-150 Activity 3.csproj|c:\\users\\somis\\source\\repos\\cst-150\\cst-150 activity 3\\cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33C51411-527E-4646-8E7E-DF97AC62EFF7}|CST-150 Activity 3\\CST-150 Activity 3.csproj|solutionrelative:cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|c:\\users\\somis\\source\\repos\\cst-150\\cst-150 activity 3\\cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|solutionrelative:cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33C51411-527E-4646-8E7E-DF97AC62EFF7}|CST-150 Activity 3\\CST-150 Activity 3.csproj|c:\\users\\somis\\source\\repos\\cst-150\\cst-150 activity 3\\cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|c:\\users\\somis\\source\\repos\\cst-150\\cst-150 activity 3\\cst-150 activity 3\\frmmain.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|solutionrelative:cst-150 activity 3\\frmmain.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|c:\\users\\somis\\source\\repos\\cst-150\\cst-150 activity 3\\cst-150 activity 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|solutionrelative:cst-150 activity 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|c:\\users\\somis\\source\\repos\\cst-150\\cst-150 activity 3\\cst-150 activity 3\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|solutionrelative:cst-150 activity 3\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|c:\\users\\somis\\source\\repos\\cst-150\\cst-150 activity 3\\cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{83120A60-F4D7-1CDD-B263-A1580D6C75FA}|CST-150 Activity 3\\CST-150 Activity 3.csproj|solutionrelative:cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C51411-527E-4646-8E7E-DF97AC62EFF7}|CST-150 Activity 3\\CST-150 Activity 3.csproj|C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{33C51411-527E-4646-8E7E-DF97AC62EFF7}|CST-150 Activity 3\\CST-150 Activity 3.csproj|solutionrelative:cst-150 activity 3\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33C51411-527E-4646-8E7E-DF97AC62EFF7}|CST-150 Activity 3\\CST-150 Activity 3.csproj|c:\\users\\somis\\source\\repos\\cst-150\\cst-150 activity 3\\cst-150 activity 3\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33C51411-527E-4646-8E7E-DF97AC62EFF7}|CST-150 Activity 3\\CST-150 Activity 3.csproj|solutionrelative:cst-150 activity 3\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,8 +34,62 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\Program.cs",
+              "RelativeDocumentMoniker": "CST-150 Activity 3\\Program.cs",
+              "ToolTip": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\Program.cs",
+              "RelativeToolTip": "CST-150 Activity 3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:42:37.06Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMain.resx",
+              "DocumentMoniker": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.resx",
+              "RelativeDocumentMoniker": "CST-150 Activity 3\\FrmMain.resx",
+              "ToolTip": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.resx",
+              "RelativeToolTip": "CST-150 Activity 3\\FrmMain.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-20T19:42:36.496Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMain.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.Designer.cs",
+              "RelativeDocumentMoniker": "CST-150 Activity 3\\FrmMain.Designer.cs",
+              "ToolTip": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.Designer.cs",
+              "RelativeToolTip": "CST-150 Activity 3\\FrmMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:42:32.421Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.cs",
+              "RelativeDocumentMoniker": "CST-150 Activity 3\\FrmMain.cs",
+              "ToolTip": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.cs [Design]",
+              "RelativeToolTip": "CST-150 Activity 3\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:42:27.642Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -32,7 +98,7 @@
               "RelativeDocumentMoniker": "CST-150 Activity 3\\FrmMain.cs",
               "ToolTip": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.cs",
               "RelativeToolTip": "CST-150 Activity 3\\FrmMain.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAowC8AAABRAAAAAAAAAA==",
+              "ViewState": "AgIAACkAAAAAAAAAAAA9wD4AAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T20:40:36.936Z",
               "EditorCaption": "",
@@ -40,7 +106,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "FrmMain.cs [Design]",
               "DocumentMoniker": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.cs",
               "RelativeDocumentMoniker": "CST-150 Activity 3\\FrmMain.cs",
@@ -48,21 +114,6 @@
               "RelativeToolTip": "CST-150 Activity 3\\FrmMain.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T20:42:39.122Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FrmMain.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.Designer.cs",
-              "RelativeDocumentMoniker": "CST-150 Activity 3\\FrmMain.Designer.cs",
-              "ToolTip": "C:\\Users\\somis\\source\\repos\\CST-150\\CST-150 Activity 3\\CST-150 Activity 3\\FrmMain.Designer.cs",
-              "RelativeToolTip": "CST-150 Activity 3\\FrmMain.Designer.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAMwFUAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T20:42:04.42Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

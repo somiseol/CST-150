@@ -2,7 +2,7 @@
  * Somi Seol
  * CST-150
  * Milestone_3
- * 20261213
+ * 20261220
  */
 
 using System.Xml.Linq;
@@ -19,7 +19,6 @@ namespace Milestone_3
             InitializeComponent();
             lblInventory.Text = "";
 
-            // read from file
             string[] lines = Array.Empty<string>();  // default, empty if file not found err
 
             try
